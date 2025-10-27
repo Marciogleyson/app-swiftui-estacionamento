@@ -1,3 +1,10 @@
+//
+//  EstacionamentoAppApp.swift
+//  EstacionamentoApp
+//
+//  Created by Marcio Ramos on 15/10/25.
+//
+
 import SwiftUI
 import Combine
 import CryptoKit
